@@ -4,6 +4,8 @@
 
 [PDF, Sanskrit and English](bhaskara-i-aryabhatiyabhashya-sa-en.pdf), 492 pages
 
+**For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Bhaskara_I_Commentary_on_the_Aryabhatiya_Sanskrit_and_English.epub) (EPUB, 1.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Bhaskara_I_Commentary_on_the_Aryabhatiya_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
+
 In the year 499 Āryabhaṭa put the mathematics and the astronomy of his time into 121 verses, so short that hardly one of them can be used without a teacher. In 629 Bhāskara became that teacher. He takes every verse apart word by word, lets somebody object, answers, and then calculates: with a hawk and a mouse, a lotus flower in the wind, merchants and their saffron, and planets that have to come back to the same place on a given day of the week. It is the oldest explanation of the *Āryabhaṭīya* that has come down to us. (The Bhāskara of the *Līlāvatī* lived five hundred years later.)
 
 All the manuscripts break off in the sixth verse of the last chapter. From there on the text is that of Someśvara, who took what is best from Bhāskara's commentary and made a shorter one.
