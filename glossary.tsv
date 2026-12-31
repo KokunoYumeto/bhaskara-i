@@ -16,9 +16,9 @@ Numbers	वर्ग, कृति	varga, kṛti	square	Words for a square: G03.
 Numbers	घन	ghana	cube; solid	
 Numbers	मूल	mūla	root; capital	
 Numbers	करणी	karaṇī	surd	The square itself. With a number: the length whose square is that number. “Because it makes, *karoti*, the hypotenuse and the sides equal” (G01.32).
-Numbers	अंश, छेद	aṃśa, cheda	numerator, denominator	The numerator stands above the denominator, the whole number above both.
+Numbers	अंश; छेद	aṃśa; cheda	numerator; denominator	The numerator stands above the denominator, the whole number above both.
 Numbers	सवर्ण	savarṇa	of one kind	Fractions with one denominator (G26.137).
-Numbers	गुणकार, भागहार	guṇakāra, bhāgahāra	multiplier, divisor	
+Numbers	गुणकार; भागहार	guṇakāra; bhāgahāra	multiplier; divisor	
 Numbers	क्षेप	kṣepa	what is added	
 Numbers	विपरीतकर्मन्	viparītakarman	working backward	G28.2
 Numbers	सूक्ष्म; व्यावहारिक; आसन्न	sūkṣma; vyāvahārika; āsanna	exact; practical; close	He weighs these three words where he speaks of the circle (G10.13).
@@ -31,7 +31,7 @@ Figures	समदलकोटी, अवलम्बक	samadalakoṭī, avalamb
 Figures	आबाधा	ābādhā	segment	One of the two parts into which the perpendicular divides the ground.
 Figures	भू; मुख	bhū; mukha	ground; face	The two parallel sides of a four-sided figure, below and above.
 Figures	समचतुरश्र; आयतचतुरश्र	samacaturaśra; āyatacaturaśra	figure with four equal sides; rectangle	On the question whether every figure with four equal sides is a square: G03.12.
-Figures	सम-, द्विसम-, विषमत्र्यश्र	sama-, dvisama-, viṣamatryaśra	triangle with all sides equal, with two sides equal, with unequal sides	G06.3
+Figures	समत्र्यश्र; द्विसमत्र्यश्र; विषमत्र्यश्र	samatryaśra; dvisamatryaśra; viṣamatryaśra	triangle with all sides equal; with two sides equal; with unequal sides	G06.3
 Figures	परिधि, परिणाह	paridhi, pariṇāha	circumference	Of the planets also: the small circle.
 Figures	विष्कम्भ, व्यास	viṣkambha, vyāsa	diameter	
 Figures	विष्कम्भार्ध, व्यासार्ध	viṣkambhārdha, vyāsārdha	half the diameter, radius; Radius	With a capital: the 3,438 minutes that the radius measures in a circle of 21,600.
@@ -57,7 +57,7 @@ Series, the rule of three, the grinding	यावत्तावत्	yāvattā
 Series, the rule of three, the grinding	कुट्टाकार	kuṭṭākāra	the grinding; the grinder	The method that finds a number from its remainders, and the number by which one multiplies (G32.1).
 Series, the rule of three, the grinding	मति	mati	the number thought of	Chosen so that the division comes out (G32.15).
 Series, the rule of three, the grinding	अग्र	agra	remainder; number	In the first explanation what is left over (G32.5), in the second a number (G32.66).
-Series, the rule of three, the grinding	अपवर्तित, निरपवर्तित	apavartita, nirapavartita	reduced, in lowest terms	
+Series, the rule of three, the grinding	अपवर्तित; निरपवर्तित	apavartita; nirapavartita	reduced; in lowest terms	
 Time	युग	yuga	cycle	Of the planets: 4,320,000 years. *Caturyuga*: the cycle of the four ages, Kṛta, Tretā, Dvāpara, Kali.
 Time	मनु	manu	Manu	The time of one Manu is 72 cycles (A05.4).
 Time	काह, कल्प, ब्राह्मो दिवसः	kāha, kalpa, brāhmo divasaḥ	day of Brahmā, day of Ka	1,008 cycles (A05.20).
@@ -109,7 +109,7 @@ Eclipses	तमस्, भूच्छाया	tamas, bhūcchāyā	darkness; sh
 Eclipses	ग्रास	grāsa	bite	How far the one has come into the other.
 Eclipses	स्थित्यर्ध; विमर्दार्ध	sthityardha; vimardārdha	half the duration; half the totality	
 Eclipses	वलन	valana	deflection	How far the direction of the ecliptic is turned at the disk (L45.2).
-Gods, worlds, and rites	क, प्रजापति	ka, prajāpati	Ka, Prajāpati	“Ka is a name of Prajāpati” (A01.10). “A day of Ka” is a day of Brahmā.
+Gods, worlds, and rites	क; प्रजापति	ka; prajāpati	Ka; Prajāpati	“Ka is a name of Prajāpati” (A01.10). “A day of Ka” is a day of Brahmā.
 Gods, worlds, and rites	ब्रह्मन्	brahman	brahman	“Two kinds of brahman, brahman as word and the highest brahman” (A01.39). As a person: Brahmā, the Self-existent.
 Gods, worlds, and rites	देवता	devatā	deity	
 Gods, worlds, and rites	अन्तर्यामिन्	antaryāmin	the ruler who guides from within	A01.59
