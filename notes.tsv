@@ -92,7 +92,7 @@ G06.50-52	“Add the difference, subtract it, and halve.”	From verse 24 of thi
 G06.66	Half the product of this and the upright that rises from it	The volume of a pyramid is a third of the area of the base times the height, not half. Bhāskara explains the rule as it stands and does not notice the error.
 G06.75	the slanting edge of the pyramid	His word for the pyramid is *śṛṅgāṭaka*, the water chestnut, whose fruit has pointed horns. All six edges are equal here.
 G06.76-78	The passages are	Verses 17 and 26 of this chapter.
-G06.86-89	the surd 48	A surd is named by its square: the surd 48 is \(\sqrt{48}\). So 108, 144 and 36 stand for \(\sqrt{108}\), 12 and 6.
+G06.86-89	the root of 48	A *karaṇī* is named by its square: the *karaṇī* 48 is \(\sqrt{48}\). So 108, 144 and 36 stand for \(\sqrt{108}\), 12 and 6.
 G07.25	Multiplied by its own root	With the area \(A\) the rule gives \(A\sqrt{A}\). The volume of the sphere is 4/3 of \(A\) times half the diameter; for the diameter 2 that is about 4.19, while the rule gives about 5.57. So it is far from exact, in spite of what is said here.
 G07.38	Halve the cube of half the diameter and multiply by 9.	Today: \(\tfrac92\,r^3\). The true value is \(\tfrac43\pi r^3\), about \(4.19\,r^3\), so this practical rule comes nearer than the one called exact.
 G08.2	Multiply the two sides by the length and divide by their sum	The figure has two parallel sides, a and b; the length h is the distance between them. The diagonals cross at the distances ah/(a + b) and bh/(a + b) from the two sides, and the area is h(a + b)/2.
@@ -150,9 +150,9 @@ G19.37	the month of Kārttika	A lunar month in October and November. A month has
 G19.40-41	For the other man it is 415.	He gets what comes in on the next five days, from the 26th to the 30th. The number wanted is 5 and 25 terms come before.
 G20.2	That is the number of terms.	If \(S\) is the sum, \(a\) the first term, and \(d\) the common difference, the number of terms is \(n = \dfrac12\left[\dfrac{\sqrt{8dS + (2a-d)^2} - 2a}{d} + 1\right]\).
 G20.14	the sum is given as 583	He writes the number in words: Rāmas (3), eight, arrows (5). There are three Rāmas, and the god of love has five arrows. Such numbers are read from the right, so this is 583.
-G21.2	A sixth of the product is the pile.	For \(n\) terms this is \(\dfrac{n(n+1)(n+2)}{6}\), the sum of 1, 1 + 2, 1 + 2 + 3, and so on. The second way, \(\dfrac{(n+1)^3-(n+1)}{6}\), gives the same.
+G21.2	A sixth of the product is the solid pile.	For \(n\) terms this is \(\dfrac{n(n+1)(n+2)}{6}\), the sum of 1, 1 + 2, 1 + 2 + 3, and so on. The second way, \(\dfrac{(n+1)^3-(n+1)}{6}\), gives the same.
 G21.14	the triangular piles	Think of balls piled up in layers, each layer a triangle. The layers hold 1, 3, 6, 10, 15 and so on, so a pile of five layers has 35.
-G22.2	And the square of the pile is the pile of cubes.	In today’s signs: \(1^2 + 2^2 + \dots + n^2 = \dfrac{n(n+1)(2n+1)}{6}\), and \(1^3 + 2^3 + \dots + n^3 = (1 + 2 + \dots + n)^2\).
+G22.2	And the square of the pile is the solid pile of cubes.	In today’s signs: \(1^2 + 2^2 + \dots + n^2 = \dfrac{n(n+1)(2n+1)}{6}\), and \(1^3 + 2^3 + \dots + n^3 = (1 + 2 + \dots + n)^2\).
 G23.2	Half of what is left is the product of the two factors.	In today’s signs: \(ab = \dfrac{(a+b)^2 - (a^2+b^2)}{2}\).
 G24.2	Those are the two factors.	If the product is \(P\) and the difference is \(d\), the two factors are \(\dfrac{\sqrt{4P+d^2}+d}{2}\) and \(\dfrac{\sqrt{4P+d^2}-d}{2}\).
 G24.13	the difference is 7	He writes 7 as “sages,” after the Seven Sages, who are also the seven stars of the Great Bear.
@@ -426,7 +426,7 @@ G03.55	{2|1|9°}	The ring behind a number is his sign for what is subtracted: 2 
 A01.100-102	eight kinds of practical calculation	Brahmagupta, who wrote one year before him, also counts eight of them, ending with the shadows (*Brāhmasphuṭasiddhānta* 12.1). Later books on mathematics are arranged in the same way.
 A01.111-114	has four seeds	The seeds are four kinds of equation. *Yāvattāvat*, “so much,” later became the name of the unknown number, and *bījagaṇita*, “calculation with seeds,” the name of algebra. What exactly the other three are he does not say. They are usually taken for equations with a square, with a cube, and with more than one unknown.
 G01.32	the hypotenuse and the sides equal	The square on the hypotenuse is as large as the squares on the two sides together. In the old books on laying out altars, the *śulbasūtras*, the diagonal of a square is called *dvikaraṇī*, “making two,” because the square drawn on it is twice as large.
-G03.3-7	are all words for a square	*Karaṇī* is here the square itself. Put with a number it points to the side: a length of “10 *karaṇī*” is the length whose square is 10. This book says “the surd 10” for it.
+G03.3-7	are all words for a square	*Karaṇī* is here the square itself. Put with a number it points to the side: a length of “10 *karaṇī*” is the length whose square is 10. This book says “the root of 10” for it.
 G04.2	When the square has been subtracted from the square place	In the Sanskrit the verse begins with the division that follows. It gives only the round of steps that is repeated from place to place. The work itself begins with taking the largest square out of the last square place on the left. The rule for the cube root is built in the same way.
 G09.39	Take this very figure apart	Cut the triangle along its perpendicular, turn one half over, and lay it against the other. The two halves make a rectangle as long as the perpendicular and as wide as half the ground.
 G10.39	Here is how to set out the bow-shaped figures.	In his drawings east is above; the Sanskrit word for east also means “in front.” The letters for the four directions stand in the edition of 1976. The palm-leaf manuscript that Agathe Keller photographed in Kerala draws the figure without them.

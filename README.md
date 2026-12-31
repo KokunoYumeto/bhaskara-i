@@ -2,7 +2,7 @@
 
 > **How the English was checked.** GPT-6.2 Sol translated the whole from the Sanskrit on 29 December 2026. Twelve readers (Claude Opus 5.6, effort high) read it sentence by sentence beside the Sanskrit and calculated every example again; 108 mistakes had been hidden in their copies to measure the reading, and they found 106. Then it was compared with a machine translation in the library Pramāṇa and with what is open of Agathe Keller's work. All in all 684 places were changed. It has not yet been fully reviewed by a person who reads Sanskrit. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/bhaskara-i/issues).
 
-[PDF, Sanskrit and English](bhaskara-i-aryabhatiyabhashya-sa-en.pdf), 492 pages
+[PDF, Sanskrit and English](bhaskara-i-aryabhatiyabhashya-sa-en.pdf), 493 pages
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Bhaskara_I_Commentary_on_the_Aryabhatiya_Sanskrit_and_English.epub) (EPUB, 1.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Bhaskara_I_Commentary_on_the_Aryabhatiya_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -34,7 +34,7 @@ A is the chapter in gītī verses with the numbers of the planets, G the mathema
 
 ## Who worked on this text before
 
-- **Agathe Keller** translated the commentary on the chapter on mathematics into English: *Expounding the Mathematical Seed*, two volumes, Birkhäuser 2006, after her dissertation ([Paris 2000](https://shs.hal.science/halshs-00006349), in French, made with the help of Takao Hayashi). In 2014 she translated the 91 verses at the end of the chapter (*Indian Journal of History of Science* 49, no. 2). The book of 2006 is not open and could not be read, except for the supplement on the grinding. Her dissertation (the study volume) and five papers were read beside our English, 497 passages; that changed 45 places. What this edition says about the drawings in the manuscripts comes from her “Making Diagrams Speak” (*Historia Mathematica* 32, 2005).
+- **Agathe Keller** translated the commentary on the chapter on mathematics into English: *Expounding the Mathematical Seed*, two volumes, Birkhäuser 2006, after her dissertation ([Paris 2000](https://shs.hal.science/halshs-00006349), in French, made with the help of Takao Hayashi). In 2014 she translated the 91 verses at the end of the chapter (*Indian Journal of History of Science* 49, no. 2). The book of 2006 is not open and could not be read, except for the supplement on the grinding. Her dissertation (the study volume) and five papers were read beside our English, 497 passages; that changed 45 places. On the same day her words for the technical terms, and her reasons for them, were set beside ours one by one: *karaṇī* is no longer “surd” here, since Bhāskara uses it for the root of 144 as well, the sum of the sums is a “solid pile,” and *mati* is a number found by thinking; the glossary gives what she explains. What this edition says about the drawings in the manuscripts comes from her “Making Diagrams Speak” (*Historia Mathematica* 32, 2005).
 - **Peng Lu** translated the passage on building the sphere ([History of Science in South Asia 3, 2015](https://doi.org/10.18732/h2mw2w)).
 - **Michio Yano** explained why Someśvara takes the reversed Sine in 4.45 ([1978](https://doi.org/10.4259/ibk.26.1046)).
 - **Gemini 3.8 Flash** translated nearly the whole by machine for the library [Pramāṇa](https://indike.org/pramana/) (6 October 2026, unrevised, free of rights). It was found after our English was finished and then read beside it from beginning to end.
@@ -51,7 +51,7 @@ No other English translation of the whole commentary is known to us (searched on
 | [verses-of-aryabhata.tsv](verses-of-aryabhata.tsv) | Āryabhaṭa's verses alone, in Sanskrit, in Latin letters, and in English |
 | [verses-in-two-commentaries.tsv](verses-in-two-commentaries.tsv) | the 108 verses of the last three chapters as they stand here (from 4.7 on after Someśvara) and in [Nīlakaṇṭha's commentary](https://github.com/KokunoYumeto/nilakantha), eight hundred years later, with the words that differ and the English of both books. 31 of them have other words |
 | [notes.tsv](notes.tsv) | 461 notes, each with the words on which it hangs |
-| [glossary.tsv](glossary.tsv) | 123 words |
+| [glossary.tsv](glossary.tsv) | 133 words |
 | [readings.tsv](readings.tsv) | 37 places where we follow something else than the print of 1976, with the reason |
 | [small-misprints.tsv](small-misprints.tsv) | 13 small misprints put right |
 | [figures/figures.py](figures/figures.py) | the 58 drawings, calculated from the numbers in the text |

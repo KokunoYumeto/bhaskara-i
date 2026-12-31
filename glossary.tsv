@@ -1,9 +1,11 @@
 group	Sanskrit	in Latin letters	English	explanation
-How he explains	उद्देशक	uddeśaka	example	Mostly a verse with numbers. “I will show you how they work, in order, in the examples themselves” (G19.15).
-How he explains	न्यास, स्थापना	nyāsa, sthāpanā	setting out	The numbers and the figure as they stood on the board.
+How he explains	उद्देशक	uddeśaka	example	Mostly a verse with numbers. “I will show you how they work, in order, in the examples themselves” (G19.15). Literally a pointing out: it shows a use of the rule that the verse leaves unsaid.
+How he explains	न्यास, स्थापना	nyāsa, sthāpanā	setting out	The numbers and the figure as they stood on the board. *Nyāsa* is putting down, *sthāpanā* putting in place.
 How he explains	करण	karaṇa	working	The calculation, step by step. Elsewhere the word also means doing, a handbook, and half of a lunar day.
-How he explains	प्रत्ययकरण	pratyayakaraṇa	check	The same result found in a second way (G09.34). It is not a proof.
-How he explains	उपपत्ति	upapatti	proof, reason why it is so	“There is no proof at all that for a diameter of 1 the circumference is the surd of 10” (G10.26).
+How he explains	प्रत्ययकरण	pratyayakaraṇa	check	The same result found in a second way (G09.34). It is not a proof. Literally making one sure.
+How he explains	उपपत्ति	upapatti	proof, reason why it is so	“There is no proof at all that for a diameter of 1 the circumference is the root of 10” (G10.26). He sets it against what is only handed down, *āgama*.
+How he explains	आगम	āgama	what has been handed down	The teaching that is passed on, against what is proved (G10.26).
+How he explains	लक्षण	lakṣaṇa	rule	Literally a mark: the rule marks out a whole class of cases, the example shows one.
 How he explains	न्याय	nyāya	principle	
 How he explains	परिभाषा	paribhāṣā	convention	What everybody knows and no rule has to teach, such as weights and prices (G26.11).
 How he explains	सम्प्रदायाविच्छेद	sampradāyāviccheda	the teaching has come down without a break	On this he rests what stands in no verse (G32.15).
@@ -11,51 +13,58 @@ How he explains	आचार्य	ācārya	the master; teacher	The master is Ā
 How he explains	ननु; नैष दोषः	nanu; naiṣa doṣaḥ	But surely …; There is nothing wrong with that.	An objection, and the beginning of the answer.
 Numbers	गणित	gaṇita	mathematics; area, volume, sum	“Of two kinds”: increase and decrease (G01.3); the mathematics of quantities and that of figures (G01.33). Also what a calculation gives.
 Numbers	स्थान	sthāna	place	From place to place a number is ten times as much (G02.2).
-Numbers	शून्य, ख	śūnya, kha	zero; empty place	Drawn as a ring.
+Numbers	शून्य, ख	śūnya, kha	zero; empty place	Drawn as a ring. *Kha* is the sky, what is empty.
 Numbers	वर्ग, कृति	varga, kṛti	square	Words for a square: G03.3.
-Numbers	घन	ghana	cube; solid	
+Numbers	घन	ghana	cube; solid	One word for a solid body, for its volume, and for the third power.
 Numbers	मूल	mūla	root; capital	
-Numbers	करणी	karaṇī	surd	The square itself. With a number: the length whose square is that number. “Because it makes, *karoti*, the hypotenuse and the sides equal” (G01.32).
-Numbers	अंश; छेद	aṃśa; cheda	numerator; denominator	The numerator stands above the denominator, the whole number above both.
+Numbers	करणी	karaṇī	*karaṇī*; with a number: the root of	A number that is named by its square: the *karaṇī* 144 is 12 long. “Because it makes, *karoti*, the hypotenuse and the sides equal” (G01.32). An English surd is a root that does not come out; his word does not ask whether it does. It is first of all a way of working with figures (Keller 2000, pp. 204–212).
+Numbers	व्यवहार	vyavahāra	kind of practical calculation	There are eight (A01.100); the later books keep their names and their order.
+Numbers	बीज	bīja	seed	The kernel from which other rules grow; the four seeds are four kinds of equation (A01.111).
+Numbers	ऋण; धन	ṛṇa; dhana	debt; credit	They say whether a number is to be taken away or added (G30.40).
+Numbers	भूतसङ्ख्या	bhūtasaṅkhyā	words that stand for numbers	Things that come in fixed counts: arrows 5, mountains 7, oceans 4; the units come first (A03.37).
+Numbers	अंश; छेद	aṃśa; cheda	numerator; denominator	The numerator stands above the denominator, the whole number above both. *Cheda* is a cut; in the grinding it is also a divisor.
 Numbers	सवर्ण	savarṇa	of one kind	Fractions with one denominator (G26.137).
 Numbers	गुणकार; भागहार	guṇakāra; bhāgahāra	multiplier; divisor	
 Numbers	क्षेप	kṣepa	what is added	
 Numbers	विपरीतकर्मन्	viparītakarman	working backward	G28.2
 Numbers	सूक्ष्म; व्यावहारिक; आसन्न	sūkṣma; vyāvahārika; āsanna	exact; practical; close	He weighs these three words where he speaks of the circle (G10.13).
 Numbers	निरवशेष	niravaśeṣa	with nothing left over	Āryabhaṭa’s word for the volume of the sphere (G07.37).
-Figures	क्षेत्र	kṣetra	figure; space	
-Figures	भुजा, बाहु, पार्श्व	bhujā, bāhu, pārśva	side; base	“All words for a side” (G06.3). In the right triangle *bhujā* is the base.
-Figures	कोटि	koṭi	upright	The other short side of the right triangle.
-Figures	कर्ण	karṇa	hypotenuse; diagonal; slanting line	
-Figures	समदलकोटी, अवलम्बक	samadalakoṭī, avalambaka	perpendicular	G06.8
+Figures	क्षेत्र	kṣetra	figure; space	Literally a field.
+Figures	भुजा, बाहु, पार्श्व	bhujā, bāhu, pārśva	side; base	“All words for a side” (G06.3). In the right triangle *bhujā* is the base. *Bhujā* and *bāhu* are the arm, *pārśva* the flank.
+Figures	कोटि	koṭi	upright	The other short side of the right triangle. It may lie flat: with the lamp and the two gnomons it runs along the ground (G16.8).
+Figures	कर्ण	karṇa	hypotenuse; diagonal; slanting line	Literally the ear.
+Figures	पृष्ठ	pṛṣṭha	arc	The back of a figure in the form of a bow (G10.52).
+Figures	ऊर्ध्वभुजा	ūrdhvabhujā	the upright that rises from it	The height of a solid, thought of as one more side (G06.71).
+Figures	समदलकोटी, अवलम्बक	samadalakoṭī, avalambaka	perpendicular	G06.8 Āryabhaṭa’s word means upright with equal halves; Bhāskara makes it any perpendicular, so that the rule holds for every triangle (G06.12). *Avalambaka* is also the plumb line.
 Figures	आबाधा	ābādhā	segment	One of the two parts into which the perpendicular divides the ground.
 Figures	भू; मुख	bhū; mukha	ground; face	The two parallel sides of a four-sided figure, below and above.
-Figures	समचतुरश्र; आयतचतुरश्र	samacaturaśra; āyatacaturaśra	figure with four equal sides; rectangle	On the question whether every figure with four equal sides is a square: G03.12.
+Figures	समचतुरश्र; आयतचतुरश्र	samacaturaśra; āyatacaturaśra	figure with four equal sides; rectangle	On the question whether every figure with four equal sides is a square: G03.12. The rectangle is literally the drawn-out figure with four sides.
 Figures	समत्र्यश्र; द्विसमत्र्यश्र; विषमत्र्यश्र	samatryaśra; dvisamatryaśra; viṣamatryaśra	triangle with all sides equal; with two sides equal; with unequal sides	G06.3
 Figures	परिधि, परिणाह	paridhi, pariṇāha	circumference	Of the planets also: the small circle.
 Figures	विष्कम्भ, व्यास	viṣkambha, vyāsa	diameter	
 Figures	विष्कम्भार्ध, व्यासार्ध	viṣkambhārdha, vyāsārdha	half the diameter, radius; Radius	With a capital: the 3,438 minutes that the radius measures in a circle of 21,600.
-Figures	ज्या; ज्यार्ध, अर्धज्या	jyā; jyārdha, ardhajyā	chord; Sine	The Sine is a length, half the chord of twice the arc. He says *jyā* for both.
+Figures	ज्या; ज्यार्ध, अर्धज्या	jyā; jyārdha, ardhajyā	chord; Sine	The Sine is a length, half the chord of twice the arc. He says *jyā* for both. He often says *jyā*, string, for the half as well: the word is on its way to be the name of the Sine.
 Figures	उत्क्रमज्या; शर	utkramajyā; śara	Versed Sine, reversed Sine; arrow	The distance from the middle of the chord to the arc.
 Figures	काष्ठ, चाप	kāṣṭha, cāpa	arc	Also one of the equal small arcs into which he divides the quadrant (G11.49).
 Figures	समचाप	samacāpa	even arcs	An even number of small arcs (G11.17).
 Figures	धनुःक्षेत्र	dhanuḥkṣetra	bow-shaped figure	G10.42
 Figures	सम्पातशर	sampātaśara	arrows of the crossing	The arrows of the two bows where two circles overlap (G18.2).
-Figures	छेद्यक	chedyaka	drawing	The construction from which the Sines are read (G11.29).
+Figures	छेद्यक	chedyaka	drawing	The construction from which the Sines are read (G11.29). Literally what is to be cut: in the drawing the Sines are cut off (G12.3).
 Figures	कर्कटक	karkaṭaka	compasses	“Crab” (G13.3).
 Figures	शङ्कु; छाया	śaṅku; chāyā	gnomon; shadow	Of the Sun in the sky: the Sine of its altitude; the Sine of its distance from the zenith (G14.47).
 Series, the rule of three, the grinding	श्रेढी	śreḍhī	series	It “builds up from a first term by a common difference” (A01.103).
 Series, the rule of three, the grinding	आदि, मुख	ādi, mukha	first term	
 Series, the rule of three, the grinding	उत्तर	uttara	common difference	
 Series, the rule of three, the grinding	गच्छ, पद	gaccha, pada	number of terms	G29.3
-Series, the rule of three, the grinding	मध्यधन; अन्त्यधन	madhyadhana; antyadhana	middle amount; last term	The middle amount may lie between two terms.
-Series, the rule of three, the grinding	चिति, उपचिति	citi, upaciti	pile	1, then 1 + 2, then 1 + 2 + 3, and so on (G21.3).
-Series, the rule of three, the grinding	त्रैराशिक	trairāśika	rule of three	G26.4
-Series, the rule of three, the grinding	प्रमाण; फल; इच्छा	pramāṇa; phala; icchā	measure; fruit; wish	The three numbers of the rule of three.
+Series, the rule of three, the grinding	मध्यधन; अन्त्यधन	madhyadhana; antyadhana	middle amount; last term	The middle amount may lie between two terms. *Dhana*, money, is his word for a sum as well as for capital.
+Series, the rule of three, the grinding	चिति, उपचिति	citi, upaciti	pile	The sum 1 + 2 + 3 and so on, thought of as a heap laid in layers (G21.3).
+Series, the rule of three, the grinding	चितिघन	citighana	solid pile	The sum of these sums, a heap of all the layers (G21.8). *Vargacitighana* is the solid pile of squares, *ghanacitighana* that of cubes (G22.2).
+Series, the rule of three, the grinding	त्रैराशिक	trairāśika	rule of three	G26.4 “This is a rule of three” gives the reason of a calculation: two pairs of lines stand in the same proportion (G08.24).
+Series, the rule of three, the grinding	प्रमाण; फल; इच्छा	pramāṇa; phala; icchā	measure; fruit; wish	The three numbers of the rule of three. *Phala*, fruit, is also the area of a figure, and interest.
 Series, the rule of three, the grinding	गुलिका; रूपक	gulikā; rūpaka	bead; coin	“By the word ‘bead’ he means a thing whose price we do not know” (G30.3).
-Series, the rule of three, the grinding	यावत्तावत्	yāvattāvat	so much	The unknown amount (G30.23).
-Series, the rule of three, the grinding	कुट्टाकार	kuṭṭākāra	the grinding; the grinder	The method that finds a number from its remainders, and the number by which one multiplies (G32.1).
-Series, the rule of three, the grinding	मति	mati	the number thought of	Chosen so that the division comes out (G32.15).
+Series, the rule of three, the grinding	यावत्तावत्	yāvattāvat	so much	The unknown amount (G30.23). Literally as much as … so much.
+Series, the rule of three, the grinding	कुट्टाकार	kuṭṭākāra	the grinding; the grinder	The method that finds a number from its remainders, and the number by which one multiplies (G32.1). Division after division breaks two large numbers down, as a pestle does with grain.
+Series, the rule of three, the grinding	मति	mati	the number found by thinking	*Mati* is insight. “Multiply by a number that you find by your own wits,” so that the division comes out (G32.15).
 Series, the rule of three, the grinding	अग्र	agra	remainder; number	In the first explanation what is left over (G32.5), in the second a number (G32.66).
 Series, the rule of three, the grinding	अपवर्तित; निरपवर्तित	apavartita; nirapavartita	reduced; in lowest terms	
 Time	युग	yuga	cycle	Of the planets: 4,320,000 years. *Caturyuga*: the cycle of the four ages, Kṛta, Tretā, Dvāpara, Kali.
@@ -81,12 +90,12 @@ The planets and their circles	उच्चनीचवृत्त	uccanīcavṛ
 The planets and their circles	उच्च; नीच	ucca; nīca	apogee, high; perigee, low	High is where a planet looks small because the hypotenuse is long; low is where it looks large (K04.17).
 The planets and their circles	मन्दोच्च; शीघ्रोच्च	mandocca; śīghrocca	slow apogee; fast apogee	The two points from which the two corrections of a planet are reckoned. For Mars, Jupiter, and Saturn the fast apogee is the mean Sun.
 The planets and their circles	केन्द्र	kendra	anomaly; center	The distance of a planet from its apogee. In figures the center.
-The planets and their circles	मध्यम; स्फुट	madhyama; sphuṭa	mean; true	
+The planets and their circles	मध्यम; स्फुट	madhyama; sphuṭa	mean; true	*Sphuṭa* is literally clear.
 The planets and their circles	भुक्ति	bhukti	daily motion	
 The planets and their circles	वक्र; अनुवक्र	vakra; anuvakra	retrograde, turning back; going forward again	K17.31
 The planets and their circles	अविशेष	aviśeṣa	repeating until nothing changes	K21.40
 The planets and their circles	भूताराग्रहविवर	bhūtārāgrahavivara	distance between the Earth and a star-planet	K25.2
-The planets and their circles	पात	pāta	node	
+The planets and their circles	पात	pāta	node	Literally a fall; also the point where two lines of a figure cross (G08.12).
 The planets and their circles	विक्षेप	vikṣepa	latitude	The distance from the ecliptic (A08.14).
 The planets and their circles	अपक्रम	apakrama	declination	The distance from the equator (A08.5).
 The sphere and the observer	भूगोल; भगोल; खगोल	bhūgola; bhagola; khagola	globe of the Earth; sphere of the stars; sphere of the sky	The sphere of the stars turns inside that of the sky (L01.54).
@@ -95,7 +104,7 @@ The sphere and the observer	स्वाहोरात्र	svāhorātra	day c
 The sphere and the observer	क्षितिज	kṣitija	horizon	
 The sphere and the observer	उन्मण्डल	unmaṇḍala	six o’clock circle	“The circle of rising” (L19.6). It goes through the poles and the east and west points.
 The sphere and the observer	सममण्डल	samamaṇḍala	prime vertical	L01.49
-The sphere and the observer	अक्ष; अवलम्बक	akṣa; avalambaka	geographical latitude; colatitude	Mostly their Sines are meant.
+The sphere and the observer	अक्ष; अवलम्बक	akṣa; avalambaka	geographical latitude; colatitude	Mostly their Sines are meant. *Avalambaka* is the perpendicular of a triangle too: the triangle of the gnomon lends its names to the sky.
 The sphere and the observer	क्षितिज्या	kṣitijyā	Earth Sine	The piece of the day circle’s radius between the horizon and the six o’clock circle (L26.2).
 The sphere and the observer	चरदल	caradala	ascensional difference	The time between sunrise and the moment when the Sun crosses the six o’clock circle (L19.11).
 The sphere and the observer	लग्न	lagna	ascendant	The point of the ecliptic that is rising.
@@ -106,7 +115,7 @@ The sphere and the observer	प्रवह	pravaha	Pravaha	The wind that carrie
 Eclipses	ग्राह्य; ग्राहक	grāhya; grāhaka	the one that is seized; the one that seizes	
 Eclipses	स्पर्श; मोक्ष	sparśa; mokṣa	the touch; the release	The beginning and the end of an eclipse.
 Eclipses	तमस्, भूच्छाया	tamas, bhūcchāyā	darkness; shadow of the Earth	
-Eclipses	ग्रास	grāsa	bite	How far the one has come into the other.
+Eclipses	ग्रास	grāsa	bite	How far the one has come into the other. Literally a mouthful. Āryabhaṭa has the word for any two circles that overlap (G18.2).
 Eclipses	स्थित्यर्ध; विमर्दार्ध	sthityardha; vimardārdha	half the duration; half the totality	
 Eclipses	वलन	valana	deflection	How far the direction of the ecliptic is turned at the disk (L45.2).
 Gods, worlds, and rites	क; प्रजापति	ka; prajāpati	Ka; Prajāpati	“Ka is a name of Prajāpati” (A01.10). “A day of Ka” is a day of Brahmā.
@@ -120,5 +129,6 @@ Gods, worlds, and rites	ज्योतिषामयन	jyotiṣām ayana	the 
 Gods, worlds, and rites	यज्ञ	yajña	offering	
 Gods, worlds, and rites	संस्कार	saṃskāra	rite of passage	From conception on (A02.164). In number words 48.
 Gods, worlds, and rites	श्राद्ध	śrāddha	the meal for the ancestors	A02.188
-Gods, worlds, and rites	दैवज्ञ, सांवत्सर	daivajña, sāṃvatsara	astronomer	The one whom people ask for the right day (A02.192).
+Gods, worlds, and rites	दैवज्ञ	daivajña	astrologer	The one who knows fate: people ask what will happen to them and which day is right (A02.192).
+Gods, worlds, and rites	सांवत्सर	sāṃvatsara	maker of calendars	From *saṃvatsara*, year: the one who reckons the year (G12.35).
 Gods, worlds, and rites	रोमक	romaka	Roman; Romaka	K05.24
