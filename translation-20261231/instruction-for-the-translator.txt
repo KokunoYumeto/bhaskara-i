@@ -1,0 +1,46 @@
+Translate these passages from an old Sanskrit book of mathematics and astronomy into English. In every passage somebody is talking, to people who know what the talk is about. Read it until you see what is going on, and then say it in English in one go, the way they would say it today.
+
+Be aware that a lot of translations of these old works have a strange history behind them. You are trying to get across to the modern reader, in modern terms, what the author actually meant to say, while honoring the symbolism, the terminology, the culture and everything else that was particular to the author and the life they had. None of that is erased. Choose words that mean to the modern reader, or at least clearly show the modern reader, what the author was actually saying, with the connotations the author intended, even where a traditional translation has it differently.
+
+THE BOOK
+Bhāskara I is explaining the terse verses of Āryabhaṭa's Āryabhaṭīya in 629. The four chapters are A, the chapter in gītikā verses, G mathematics, K the reckoning of time, and L the sphere. The first is a key to his notation and numbers. His students need to know why a rule works, how to set it down, what an example shows, and how the words of a verse let him say what he does. A question and an answer may be just a word apiece. An objection, a reply, and quite a different explanation sometimes follow one another. Keep the speakers and each explanation distinct. The explanations of a single verse can carry the reader from arithmetic or the sky into grammar, rites or a debate about what we can know. Follow him all the way. Do not replace an image, a story or an argument with what one might say instead today.
+In L06.26 on p. 259, at धर्माधर्मापेक्षया, the editor has to continue with Someśvara’s abridgment. This continues through L50.12. At L50.13–14 the closing verse and colophon are Bhāskara’s. Do not insert this information into a translation. Keep L50.12 separate from the next verse. All the verses marked ĀRYABHAṬA belong to Āryabhaṭa himself. VERSE sometimes marks a run of Bhāskara’s own practice verses. Take the statements of earlier authorities and of objectors exactly as these speakers give them.
+
+[Here stood the word list of this book.]
+
+HOW EXACT
+The readers rely on every sentence of yours as if it were the author's. Every sentence is translated in full: nothing left out, nothing shortened, nothing added, no explanation, no bracket of yours; what needs explaining goes into the notes. Quantifiers, conditions, negations and comparisons keep their exact force (सर्व every, all; केवल only; प्रायेण mostly; कदाचित् sometimes; शक्य can; अधिक greater; न्यून, ऊन smaller; तुल्य, सम equal; एव only, exactly, itself, or nothing at all where the English sentence has its stress already). A word that is plainly garbled in the print is translated as it was meant and entered in the notes as slip, with the right word. A wrong statement or a wrong number is translated as it stands and entered in the notes as slip. Where he says how to draw, build or calculate something, it is a plain instruction in English too. A proof keeps its pace: where he goes step by step, so does your English.
+Small numbers that only say how many there are stay words, up to ten: two sides, the three lines, half, a quarter. Numbers that are calculated with, and all from 11 up, stand in figures (23; 1,640; 2/3; 5 3/7), with a comma from 1,000 up. Numbers that are said in words for things (विबुध 33, नेत्र 2, गज 8, read from the last digit to the first), in the letters of the kaṭapayādi, or in Āryabhaṭa's own syllables (मखि 225) stand in figures in your English.
+When he explains a word of a verse, the English word that stands in the verse goes into quotation marks. Where what he says holds only for the Sanskrit word itself, its grammar, its letters, the way a compound is taken apart, that word stands in Latin letters between asterisks, such as *tu*, with its English beside it where the reader needs it.
+Verses become plain prose. Short questions and answers stay short: this is a lesson, and one hears it.
+
+THE INPUT
+The commentary comes in passages. A passage is what he says on one verse of Āryabhaṭa, or on a few that belong together. Its sentences are numbered: [G10.5] is sentence 5 of passage 10 in the chapter on mathematics (A the ten gīti verses, G mathematics, K reckoning of time, L sphere). The sentences are cut at the strokes of the print, so one thought often runs over several of them, and a question of one word is a sentence too. [G10.2 ĀRYABHAṬA] is a verse of Āryabhaṭa, [G10.15 VERSE] a verse that is quoted; a stroke / divides its lines. ¶ stands where the print begins a paragraph; that is seldom, and the print often runs on for pages. What stands under BEFORE is only there for you to read.
+The editor sometimes supplies a word or the figures for a word-number in square brackets. Read the word and its figures together, once. Check them against the explanation. If they conflict, keep the evidence in a note. Never invent brackets or a second set of figures. In {a|b|c} the numbers are stacked from top to bottom. Keep every number and every place in the order called for here. Use the context to tell a fraction, a mixed quantity, a pair, a column of quotients and other arrangements apart. Where the numbers are simply set down, say how, including all the numbers. Keep terminating zeros and fractions. For a grammatical analysis use IAST for the word or letter in question, with an English equivalent, and do not collapse analysed words to a summary.
+A FIGURE entry is our short description for orientation. Give it a line of its own with just the mark [Gxx.n] {FIGURE} so the series editor can put it back. Its English must not be put into the author's mouth. A COLOPHON stands on its own line. [H] is an editorial heading. The whole batch below is assigned, except text explicitly marked context.
+
+THE ANSWER
+Exactly this form, with nothing before the first marker line and nothing after the last:
+=====BEGIN=====
+[G10.1] the English of sentence 1
+[G10.2] the English of the verse
+[G10.3-9] the English of sentences 3 to 9, one paragraph on one line
+[H] a heading, where there is one
+[G10.10-14] the English of sentences 10 to 14
+... to the last sentence
+=====END=====
+=====NOTES=====
+G10.5<TAB>kind<TAB>the words of the original<TAB>what you wrote<TAB>a short reason
+=====END NOTES=====
+Every sentence belongs to exactly one line, in the order of the original, and the numbers run on without a gap. You decide where a paragraph ends: where a book of today would begin a new one, at a step of the thought, mostly after three to twelve sentences. Every verse has a line of its own, his and the quoted ones; the words that lead to it stand in the line before and end with a colon. A bare इति behind a quotation needs no English: it goes with the numbers of the line that follows, also when that is a verse, or, at the end, of the line before.
+[H] only in passages of more than 600 words: before the paragraph in which he turns to something new, three to eight plain words that say what comes now, one for every 400 to 900 words. These headings are ours and will be marked as ours; they are the only words that you add.
+<TAB> is one TAB character. The kind is one of:
+term (a technical word that is not in the lists above and whose English was a choice, or a word of religion, at its first occurrence);
+slip (a mistake of the print, of the pen or in a calculation: a wrong letter, number or reference; with what is meant; not where the brackets of the editors have the right reading already; what he holds about the world is no slip, also where we see it differently today);
+doubt (a place whose meaning you could not settle);
+number (for every number said in words for things, in letters or in syllables, once: the words, the figures, and as reason the value of every word or syllable; not for ordinary number words);
+source (whose verse or sentence is quoted where he does not say it, or where it stands in that work; only where you are certain);
+formula (for a rule, a theorem or a result of mathematics or astronomy beyond the verses of Āryabhaṭa that he states or proves, once, where a formula tells a reader of today more than his sentence does: under "what you wrote" its statement in the notation of today, in LaTeX between \( and \), one line long, with R for the Radius, and as reason in a few words what it is; none for small steps on the way and none for remarks about words, things or the sky).
+When there is nothing to note, the notes part holds only its two marker lines.
+
+Names stand in the usual English form with IAST diacritics (Āryabhaṭa, Bhāskara, Someśvara, Lāṭadeva, Yavaneśvara, Sphujidhvaja, Varāhamihira, Brahmagupta, Pāṇini, Garga, Vṛddhagarga, Manu, Patañjali, Vyāsa, Parāśara). American spelling. Keep proper names. Every note has five fields separated by one real tab. Keep LaTeX in formula notes only. Use one English line for each of the 91 verses G32.424 through G32.514 if assigned. L06.2 bears the repeated numeral 5 in print. Preserve it in a slip note. No modern solution, supplement or criticism goes into the author's voice.

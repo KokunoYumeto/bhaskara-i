@@ -1,0 +1,124 @@
+group	Sanskrit	in Latin letters	English	explanation
+How he explains	उद्देशक	uddeśaka	example	Mostly a verse with numbers. “I will show you how they work, in order, in the examples themselves” ({{G19.15}}).
+How he explains	न्यास, स्थापना	nyāsa, sthāpanā	setting out	The numbers and the figure as they stood on the board.
+How he explains	करण	karaṇa	working	The calculation, step by step. Elsewhere the word also means doing, a handbook, and half of a lunar day.
+How he explains	प्रत्ययकरण	pratyayakaraṇa	check	The same result found in a second way ({{G09.34}}). It is not a proof.
+How he explains	उपपत्ति	upapatti	proof, reason why it is so	“There is no proof at all that for a diameter of 1 the circumference is the surd of 10” ({{G10.26}}).
+How he explains	न्याय	nyāya	principle	
+How he explains	परिभाषा	paribhāṣā	convention	What everybody knows and no rule has to teach, such as weights and prices ({{G26.11}}).
+How he explains	सम्प्रदायाविच्छेद	sampradāyāviccheda	the teaching has come down without a break	On this he rests what stands in no verse ({{G32.15}}).
+How he explains	आचार्य	ācārya	the master; teacher	The master is Āryabhaṭa; Prabhākara and others are teachers.
+How he explains	ननु; नैष दोषः	nanu; naiṣa doṣaḥ	But surely …; There is nothing wrong with that.	An objection, and the beginning of the answer.
+Numbers	गणित	gaṇita	mathematics; area, volume, sum	“Of two kinds”: increase and decrease ({{G01.3}}); the mathematics of quantities and that of figures ({{G01.33}}). Also what a calculation gives.
+Numbers	स्थान	sthāna	place	From place to place a number is ten times as much ({{G02.2}}).
+Numbers	शून्य, ख	śūnya, kha	zero; empty place	Drawn as a ring.
+Numbers	वर्ग, कृति	varga, kṛti	square	Words for a square: {{G03.3}}.
+Numbers	घन	ghana	cube; solid	
+Numbers	मूल	mūla	root; capital	
+Numbers	करणी	karaṇī	surd	The square itself. With a number: the length whose square is that number. “Because it makes, *karoti*, the hypotenuse and the sides equal” ({{G01.32}}).
+Numbers	अंश, छेद	aṃśa, cheda	numerator, denominator	The numerator stands above the denominator, the whole number above both.
+Numbers	सवर्ण	savarṇa	of one kind	Fractions with one denominator ({{G26.137}}).
+Numbers	गुणकार, भागहार	guṇakāra, bhāgahāra	multiplier, divisor	
+Numbers	क्षेप	kṣepa	what is added	
+Numbers	विपरीतकर्मन्	viparītakarman	working backward	{{G28.2}}
+Numbers	सूक्ष्म; व्यावहारिक; आसन्न	sūkṣma; vyāvahārika; āsanna	exact; practical; close	He weighs these three words where he speaks of the circle ({{G10.13}}).
+Numbers	निरवशेष	niravaśeṣa	with nothing left over	Āryabhaṭa’s word for the volume of the sphere ({{G07.37}}).
+Figures	क्षेत्र	kṣetra	figure; space	
+Figures	भुजा, बाहु, पार्श्व	bhujā, bāhu, pārśva	side; base	“All words for a side” ({{G06.3}}). In the right triangle *bhujā* is the base.
+Figures	कोटि	koṭi	upright	The other short side of the right triangle.
+Figures	कर्ण	karṇa	hypotenuse; diagonal; slanting line	
+Figures	समदलकोटी, अवलम्बक	samadalakoṭī, avalambaka	perpendicular	{{G06.8}}
+Figures	आबाधा	ābādhā	segment	One of the two parts into which the perpendicular divides the ground.
+Figures	भू; मुख	bhū; mukha	ground; face	The two parallel sides of a four-sided figure, below and above.
+Figures	समचतुरश्र; आयतचतुरश्र	samacaturaśra; āyatacaturaśra	figure with four equal sides; rectangle	On the question whether every figure with four equal sides is a square: {{G03.12}}.
+Figures	सम-, द्विसम-, विषमत्र्यश्र	sama-, dvisama-, viṣamatryaśra	triangle with all sides equal, with two sides equal, with unequal sides	{{G06.3}}
+Figures	परिधि, परिणाह	paridhi, pariṇāha	circumference	Of the planets also: the small circle.
+Figures	विष्कम्भ, व्यास	viṣkambha, vyāsa	diameter	
+Figures	विष्कम्भार्ध, व्यासार्ध	viṣkambhārdha, vyāsārdha	half the diameter, radius; Radius	With a capital: the 3,438 minutes that the radius measures in a circle of 21,600.
+Figures	ज्या; ज्यार्ध, अर्धज्या	jyā; jyārdha, ardhajyā	chord; Sine	The Sine is a length, half the chord of twice the arc. He says *jyā* for both.
+Figures	उत्क्रमज्या; शर	utkramajyā; śara	Versed Sine, reversed Sine; arrow	The distance from the middle of the chord to the arc.
+Figures	काष्ठ, चाप	kāṣṭha, cāpa	arc	Also one of the equal small arcs into which he divides the quadrant ({{G11.49}}).
+Figures	समचाप	samacāpa	even arcs	An even number of small arcs ({{G11.17}}).
+Figures	धनुःक्षेत्र	dhanuḥkṣetra	bow-shaped figure	{{G10.42}}
+Figures	सम्पातशर	sampātaśara	arrows of the crossing	The arrows of the two bows where two circles overlap ({{G18.2}}).
+Figures	छेद्यक	chedyaka	drawing	The construction from which the Sines are read ({{G11.29}}).
+Figures	कर्कटक	karkaṭaka	compasses	“Crab” ({{G13.3}}).
+Figures	शङ्कु; छाया	śaṅku; chāyā	gnomon; shadow	Of the Sun in the sky: the Sine of its altitude; the Sine of its distance from the zenith ({{G14.47}}).
+Series, the rule of three, the grinding	श्रेढी	śreḍhī	series	“It builds up from a first term by a common difference” ({{A01.103}}).
+Series, the rule of three, the grinding	आदि, मुख	ādi, mukha	first term	
+Series, the rule of three, the grinding	उत्तर	uttara	common difference	
+Series, the rule of three, the grinding	गच्छ, पद	gaccha, pada	number of terms	{{G29.3}}
+Series, the rule of three, the grinding	मध्यधन; अन्त्यधन	madhyadhana; antyadhana	middle amount; last term	The middle amount may lie between two terms.
+Series, the rule of three, the grinding	चिति, उपचिति	citi, upaciti	pile	1, then 1 + 2, then 1 + 2 + 3, and so on ({{G21.3}}).
+Series, the rule of three, the grinding	त्रैराशिक	trairāśika	rule of three	{{G26.4}}
+Series, the rule of three, the grinding	प्रमाण; फल; इच्छा	pramāṇa; phala; icchā	measure; fruit; wish	The three numbers of the rule of three.
+Series, the rule of three, the grinding	गुलिका; रूपक	gulikā; rūpaka	bead; coin	“By the word ‘bead’ he means a thing whose price we do not know” ({{G30.3}}).
+Series, the rule of three, the grinding	यावत्तावत्	yāvattāvat	so much	The unknown amount ({{G30.23}}).
+Series, the rule of three, the grinding	कुट्टाकार	kuṭṭākāra	the grinding; the grinder	The method that finds a number from its remainders, and the number by which one multiplies ({{G32.1}}).
+Series, the rule of three, the grinding	मति	mati	the number thought of	Chosen so that the division comes out ({{G32.15}}).
+Series, the rule of three, the grinding	अग्र	agra	remainder; number	In the first explanation what is left over ({{G32.5}}), in the second a number ({{G32.66}}).
+Series, the rule of three, the grinding	अपवर्तित, निरपवर्तित	apavartita, nirapavartita	reduced, in lowest terms	
+Time	युग	yuga	cycle	Of the planets: 4,320,000 years. *Caturyuga*: the cycle of the four ages, Kṛta, Tretā, Dvāpara, Kali.
+Time	मनु	manu	Manu	The time of one Manu is 72 cycles ({{A05.4}}).
+Time	काह, कल्प, ब्राह्मो दिवसः	kāha, kalpa, brāhmo divasaḥ	a day of Ka, of Brahmā	1,008 cycles ({{A05.20}}).
+Time	भगण, परिवर्त	bhagaṇa, parivarta	revolution; turn	
+Time	अहर्गण	ahargaṇa	number of days elapsed	Mostly since the beginning of the Kali age.
+Time	सौर; चान्द्र; सावन; नाक्षत्र	saura; cāndra; sāvana; nākṣatra	solar; lunar; civil; sidereal	The four measures of time ({{K05.109}}). A civil day goes from sunrise to sunrise.
+Time	तिथि	tithi	lunar day	A 30th of a lunar month.
+Time	अधिमास	adhimāsa	intercalary month; extra month	The lunar months that a cycle has beyond its solar months ({{K06.2}}).
+Time	अवमरात्र, तिथिप्रलय	avamarātra, tithipralaya	omitted lunar day	The lunar days that a cycle has beyond its civil days ({{K06.2}}).
+Time	नाडिका, घटिका; विनाडिका	nāḍikā, ghaṭikā; vināḍikā	nāḍikā, ghaṭikā; vināḍikā	A 60th of a day, 24 minutes; a 60th of that, 24 seconds.
+Time	प्राण	prāṇa	breath	A sixth of a vināḍikā, 4 seconds. In one breath the circle of the stars turns by one minute.
+Time	व्यतीपात	vyatīpāta	vyatīpāta	The Sun and the Moon stand equally far from the equator, on different courses ({{K03.54}}). A time of bad promise.
+Time	उत्सर्पिणी; अपसर्पिणी	utsarpiṇī; apasarpiṇī	rise; decline	Of a cycle ({{K09.2}}).
+Time	अयन	ayana	half of the year; northward and southward course	
+Time	विषुवत्	viṣuvat	equinox; equator	
+The planets and their circles	ग्रह; ताराग्रह	graha; tārāgraha	planet; star-planet	The Sun and the Moon are planets too. The star-planets are Mercury, Venus, Mars, Jupiter, and Saturn.
+The planets and their circles	योजन	yojana	yojana	8,000 times the height of a man ({{A07.6}}).
+The planets and their circles	कक्ष्या	kakṣyā	orbit	
+The planets and their circles	प्रतिमण्डल	pratimaṇḍala	eccentric circle	As large as the orbit circle, with its center away from the Earth ({{K18.2}}).
+The planets and their circles	उच्चनीचवृत्त	uccanīcavṛtta	circle of high and low	The small circle whose center goes around on the orbit ({{K19.2}}).
+The planets and their circles	उच्च; नीच	ucca; nīca	apogee, high; perigee, low	High is where a planet looks small because the hypotenuse is long; low is where it looks large ({{K04.17}}).
+The planets and their circles	मन्दोच्च; शीघ्रोच्च	mandocca; śīghrocca	slow apogee; fast apogee	The two points from which the two corrections of a planet are reckoned. For Mars, Jupiter, and Saturn the fast apogee is the mean Sun.
+The planets and their circles	केन्द्र	kendra	anomaly; center	The distance of a planet from its apogee. In figures the center.
+The planets and their circles	मध्यम; स्फुट	madhyama; sphuṭa	mean; true	
+The planets and their circles	भुक्ति	bhukti	daily motion	
+The planets and their circles	वक्र; अनुवक्र	vakra; anuvakra	turning back; going forward again	{{K17.31}}
+The planets and their circles	अविशेष	aviśeṣa	repeating until nothing changes	{{K21.40}}
+The planets and their circles	भूताराग्रहविवर	bhūtārāgrahavivara	distance between the Earth and a star-planet	{{K25.2}}
+The planets and their circles	पात	pāta	node	
+The planets and their circles	विक्षेप	vikṣepa	latitude	The distance from the ecliptic ({{A08.14}}).
+The planets and their circles	अपक्रम	apakrama	declination	The distance from the equator ({{A08.5}}).
+The sphere and the observer	भूगोल; भगोल; खगोल	bhūgola; bhagola; khagola	globe of the Earth; sphere of the stars; sphere of the sky	The sphere of the stars turns inside that of the sky ({{L01.54}}).
+The sphere and the observer	अपमण्डल	apamaṇḍala	ecliptic	
+The sphere and the observer	स्वाहोरात्र	svāhorātra	day circle	The circle on which a point of the sky turns in a day.
+The sphere and the observer	क्षितिज	kṣitija	horizon	
+The sphere and the observer	उन्मण्डल	unmaṇḍala	six o’clock circle	“The circle of rising” ({{L19.6}}). It goes through the poles and the east and west points.
+The sphere and the observer	सममण्डल	samamaṇḍala	prime vertical	{{L01.49}}
+The sphere and the observer	अक्ष; अवलम्बक	akṣa; avalambaka	geographical latitude; colatitude	Mostly their Sines are meant.
+The sphere and the observer	क्षितिज्या	kṣitijyā	Earth Sine	The piece of the day circle’s radius between the horizon and the six o’clock circle ({{L26.2}}).
+The sphere and the observer	चरदल	caradala	ascensional difference	The time between sunrise and the moment when the Sun crosses the six o’clock circle ({{L19.11}}).
+The sphere and the observer	लग्न	lagna	ascendant	The point of the ecliptic that is rising.
+The sphere and the observer	अर्काग्रा; शङ्क्वग्र	arkāgrā; śaṅkvagra	Sine of the Sun’s amplitude; base of the gnomon	How far from due east the Sun rises; how far the foot of the Sun’s gnomon lies from the line of rising and setting.
+The sphere and the observer	दृक्क्षेप; दृग्गति	dṛkkṣepa; dṛggati	ecliptic zenith distance; zenith distance in longitude	{{L33.2}}, {{L34.2}}
+The sphere and the observer	लम्बन; नति	lambana; nati	parallax in longitude; parallax in latitude	{{L34.8}}
+The sphere and the observer	प्रवह	pravaha	Pravaha	The wind that carries the stars and the planets around once a day ({{L10.2}}).
+Eclipses	ग्राह्य; ग्राहक	grāhya; grāhaka	the one that is seized; the one that seizes	
+Eclipses	स्पर्श; मोक्ष	sparśa; mokṣa	the touch; the release	The beginning and the end of an eclipse.
+Eclipses	तमस्, भूच्छाया	tamas, bhūcchāyā	darkness; shadow of the Earth	
+Eclipses	ग्रास	grāsa	bite	How far the one has come into the other.
+Eclipses	स्थित्यर्ध; विमर्दार्ध	sthityardha; vimardārdha	half the duration; half the totality	
+Eclipses	वलन	valana	deflection	How far the direction of the ecliptic is turned at the disk ({{L45.2}}).
+Gods, worlds, and rites	क, प्रजापति	ka, prajāpati	Ka, Prajāpati	“Ka is a name of Prajāpati” ({{A01.10}}). “A day of Ka” is a day of Brahmā.
+Gods, worlds, and rites	ब्रह्मन्	brahman	brahman	“Two kinds of brahman, brahman as word and the highest brahman” ({{A01.39}}). As a person: Brahmā, the Self-existent.
+Gods, worlds, and rites	देवता	devatā	deity	
+Gods, worlds, and rites	अन्तर्यामिन्	antaryāmin	the ruler who guides from within	{{A01.59}}
+Gods, worlds, and rites	पितृ; प्रेत	pitṛ; preta	ancestor; the departed	The ancestors live on the Moon, the departed at the southern pole ({{L17.2}}).
+Gods, worlds, and rites	स्वर्, नरक	svar, naraka	the world of the gods; the world below	{{L12.2}}
+Gods, worlds, and rites	मेरु; बडवामुख	meru; baḍavāmukha	Meru; the Mare’s Mouth	The Earth’s north pole and south pole.
+Gods, worlds, and rites	ज्योतिषामयन	jyotiṣām ayana	the course of the lights	The limb of the Veda that deals with the stars ({{A02.137}}).
+Gods, worlds, and rites	यज्ञ	yajña	offering	
+Gods, worlds, and rites	संस्कार	saṃskāra	rite of passage	From conception on ({{A02.164}}). In number words 48.
+Gods, worlds, and rites	श्राद्ध	śrāddha	the meal for the ancestors	{{A02.188}}
+Gods, worlds, and rites	दैवज्ञ, सांवत्सर	daivajña, sāṃvatsara	astronomer	The one whom people ask for the right day ({{A02.192}}).
+Gods, worlds, and rites	रोमक	romaka	Roman; Romaka	{{K05.24}}

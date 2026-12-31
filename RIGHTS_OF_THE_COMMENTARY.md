@@ -1,0 +1,11 @@
+# Bhāskara I and Someśvara on the *Āryabhaṭīya*: why the old text is free in the United States and in the EU
+
+Checked by Claude Opus 5.6 at effort max, 31 December 2026.
+
+**What is used.** The Sanskrit of Bhāskara I (629) with the 121 verses of Āryabhaṭa (499) that he explains, and from the sixth verse of the last chapter on the Sanskrit of Someśvara, who made an abridgment of Bhāskara's commentary in the Middle Ages (his manuscript is in Bombay). It was printed for the first time in *Āryabhaṭīya of Āryabhaṭa with the Commentary of Bhāskara I and Someśvara*, critically edited by Kripa Shankar Shukla (died 2007), New Delhi, Indian National Science Academy, 1976.
+
+**What is not used.** The English introduction, the headings, the footnotes with the variants, the appendices, and the drawings of the editor. Where he supplied a word or a number in square brackets because the manuscripts have a gap or a mistake, our text has it in square brackets; these are single words and figures that restore what the old author wrote, stated as facts about the print. What the manuscripts have at four places is likewise stated as a fact. The text was typed anew from the pages; no picture of the print and no typed text of others is used. The drawings are calculated anew from the numbers of the text.
+
+**United States.** Both authors died many centuries ago; there was no copyright in their works when they were written, and none arose at their deaths or later. A print gives its editor rights only in what the editor contributed (17 U.S.C. 103(b)). Restoration under 17 U.S.C. 104A requires that the work was protected in its source country on 1 January 1996. In India the term is counted from the death of the author (Copyright Act 1957, section 22: sixty years); section 24 on posthumous works speaks only of works in which copyright subsisted when the author died. So nothing was protected there in 1996, and nothing was restored. Counted by the Indian rule the term of the later of the two authors ended in the Middle Ages.
+
+**EU.** Both authors died more than 70 years ago. The right of the first publisher of a work that was never published before (Directive 2006/116/EC, article 4) lasts 25 years from publication: from 1976 to the end of 2001. The right that some countries give to critical editions (article 5) lasts at most 30 years: to the end of 2006.

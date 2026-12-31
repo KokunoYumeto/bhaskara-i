@@ -1,0 +1,19 @@
+% One of the short works: the English with the original, notes and glossary at the back. Compile with pdfLaTeX, three times.
+\pdfminorversion=7
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=23mm,right=23mm,top=24mm,bottom=22mm,headheight=16pt,headsep=13pt,footskip=27pt]{geometry}
+\input{preamble}
+\renewcommand{\ENtitle}{Bhāskara on the \emph{Āryabhaṭīya}}
+\begin{document}
+\pagestyle{nila}
+\input{front}
+\input{contents}
+\clearpage
+\input{body}
+\WideText
+\input{notes}
+\input{words}
+\Ptitle{original}{The Sanskrit text}{THE ORIGINAL}{The Sanskrit text}{}{आर्यभटीयभाष्यम्}\Full{The whole text, with Āryabhaṭa’s verses at their places. The small numbers at the left are the pages of the edition of 1976; a click on one leads to the same place in the English. The titles of the passages are ours. Square brackets hold what the editor supplied where the manuscripts have a gap or a mistake.}\input{original}
+\input{readings}
+\input{backmatter}
+\end{document}

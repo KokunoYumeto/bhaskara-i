@@ -1,0 +1,83 @@
+% What the short works have beside the style of the Nilakantha edition.
+\makeatletter
+\newcommand{\Beam}[1]{\llap{\normalfont\sffamily\fontsize{9}{11}\selectfont\color{Ochre}#1\hskip 4mm}}
+% a verse: {anchors and labels}{number}{in its script}{in Latin letters}{English}
+\newif\ifAfterHead \newbox\VsBox
+\newcommand{\VsIn}[5]{{\SAset\fontsize{12.6}{19.4}\selectfont\color{Ink}\raggedright\hyphenpenalty=5000\interlinepenalty=10000\noindent\strut\Beam{#2}#3\strut\par}\nobreak\vskip 1pt{\ENset\fontsize{9.4}{12.6}\selectfont\itshape\color{Dim}\raggedright\interlinepenalty=10000\noindent\strut#4\strut\par}\nobreak\vskip 4pt{\ENset\interlinepenalty=10000\noindent\strut#1#5\strut\par}}
+% a verse is never broken over two pages, and the first one stays with the heading above it
+\newcommand{\Vs}[5]{\par\ifAfterHead\global\AfterHeadfalse\else\setbox\VsBox=\vbox{\VsIn{}{#2}{#3}{#4}{#5}}\needspace{\dimexpr\ht\VsBox+\dp\VsBox\relax}\fi\VsIn{#1}{#2}{#3}{#4}{#5}\vskip 15pt}
+% a paragraph of prose with its number at the left
+\renewcommand{\Pr}[3]{\par{\ENset\noindent\strut\Beam{#2}#1#3\strut\par}\vskip\RowGap}
+\newcommand{\Or}[3]{\par{\SAset\noindent\strut\Beam{#2}#1#3\strut\par}\vskip\RowGap}
+% (the color stands after \noindent: before it, it would allow a page to end between a heading and what belongs to it)
+\newcommand{\OrigHead}[1]{\nobreak\vskip -4pt{\SAset\fontsize{11.6}{16}\selectfont\noindent\strut\color{Dim}#1\strut\par}\nobreak\vskip 5pt}
+\newcommand{\Guide}[1]{\nobreak{\ENset\fontsize{10.6}{14.6}\selectfont\itshape\interlinepenalty=10000\noindent\strut\color{Dim}#1\strut\par}\nobreak\vskip 11pt}
+\let\HeadCold\HeadC\renewcommand{\HeadC}{\par\needspace{215pt}\HeadCold}
+% a reading: {anchor}{number}{here}{elsewhere}{why}
+\newcommand{\Rdg}[5]{\par{\ENset\fontsize{10}{13.8}\selectfont\noindent\llap{\normalfont\sffamily\scriptsize\hyperlink{#1}{\color{Ochre}#2}\hskip 3mm}\emergencystretch=3em\raggedright{\color{Ink}#3}\hskip .35em\relax{\small\color{Ochre}]}\hskip .35em\relax{\color{Dim}#4}\ifx\relax#5\relax\else\enspace#5\fi\par}\vskip 3pt}
+% a formula or a small table on a line of its own, inside a note
+\newcommand{\Disp}[1]{\par\nobreak\vskip 4pt\hbox to\hsize{\hss#1\hss}\vskip 4pt\noindent\ignorespaces}
+% the glossary: the explanation gets the most room
+\renewcommand{\GRow}[4]{\par{\color{Hairline}\hrule height .25pt}\nobreak\vskip 1.5pt\noindent\hbox to\textwidth{\vtop{\hsize=\GwA\textwidth\SAset\fontsize{10.2}{14.4}\selectfont\raggedright\hyphenpenalty=5000\noindent\strut#1\strut\par}\hfil\vtop{\hsize=\GwB\textwidth\ENset\fontsize{8.8}{11.4}\selectfont\raggedright\hyphenpenalty=5000\noindent\strut\emph{#2}\strut\par}\hfil\vtop{\hsize=\GwC\textwidth\ENset\fontsize{9.4}{11.7}\selectfont\raggedright\hyphenpenalty=10000\noindent\strut#3\strut\par}\hfil\vtop{\hsize=\GwD\textwidth\ENset\fontsize{8.8}{11.4}\selectfont\raggedright\noindent\strut#4\strut\par}}\par\penalty100\vskip 1.5pt}
+\newcommand{\GwA}{.17}\newcommand{\GwB}{.17}\newcommand{\GwC}{.23}\newcommand{\GwD}{.38}
+% tables: \TabWide is what a table in the English part may take of the right margin
+\newdimen\TabW\newdimen\TabWide\TabWide=0mm
+\newcommand{\TabHead}[1]{{\leavevmode\fontsize{8.6}{10.8}\selectfont\color{Ochre}#1}}
+\newcommand{\HFr}[2]{\mbox{\fontsize{6.4}{7.6}\selectfont$\dfrac{#1}{#2}$}\rule[-7.4pt]{0pt}{0pt}}
+\newcommand{\TabTitle}[1]{\par\vskip 8pt\needspace{8\baselineskip}{\ENset\raggedright\hyphenpenalty=10000\noindent\bfseries\color{Ink}#1\par}\nobreak}
+\newcommand{\TabNote}[1]{\par\nobreak\vskip -4pt{\ENset\fontsize{9.2}{12.2}\selectfont\itshape\color{Dim}\noindent#1\par}\vskip\RowGap}
+\newcommand{\TabSmall}{\fontsize{7.4}{9.4}\selectfont\hfuzz=1pt\tabcolsep=.55mm\renewcommand{\TabHead}[1]{{\leavevmode\fontsize{7.2}{9}\selectfont\color{Ochre}##1}}}
+\newenvironment{TabSetEn}{\par\begingroup\ENset\fontsize{9.8}{12.6}\selectfont\tabcolsep=1.4mm\LTleft=0pt\LTright=-\TabWide\LTpre=5pt\LTpost=7pt}{\endgroup}
+\newenvironment{TabSetOr}{\par\begingroup\SAset\fontsize{9.4}{14}\selectfont\tabcolsep=1mm\LTleft=0pt\LTright=\fill\LTpre=5pt\LTpost=7pt}{\endgroup}
+% a figure with its caption: {height in mm}{drawing}{caption}; the letters of its points, Latin and Chinese
+\newcommand{\Figure}[3]{\par\vskip 4pt\needspace{#1mm}\noindent\hbox to\hsize{\hss#2\hss}\par\nobreak\vskip 5pt{\ENset\fontsize{9.2}{12.2}\selectfont\color{Dim}\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent#3\par}\vskip 12pt}
+\newcommand{\FE}[1]{{\normalfont\fontsize{9.4}{9.4}\selectfont\itshape #1}}\newcommand{\FZ}[1]{{\fontsize{8.2}{8.2}\selectfont\SA{#1}}}
+% one width of the text for the whole book
+% the short chapters at the end follow one another on the page
+\newcommand{\PtitleRun}[6]{\par\vskip 30pt\needspace{200pt}\ENhead{\Drop{#1}{0}{#2}\Series{#3}}\vskip 5pt\ENhead{\fontsize{19}{23}\selectfont\color{Ink}#4}\vskip 1pt\Rule\vskip 11pt}
+\renewcommand{\WideText}{\clearpage}
+\renewcommand{\ENset}{\normalfont\fontsize{11.8}{16.6}\selectfont\parindent=0pt\parskip=0pt\tolerance=900\emergencystretch=1.8em\relax}
+% a table as one piece: {width}{title}{letters}{columns}{rows}{remark}
+\newcommand{\TabType}[5]{#1\fontsize{#2}{#3}\selectfont\hfuzz=1pt\tabcolsep=#5\relax\renewcommand{\TabHead}[1]{{\leavevmode\fontsize{#4}{\dimexpr#4pt*5/4\relax}\selectfont\color{Ochre}##1}}}
+\newcommand{\TabPiece}[6]{\vtop{\hsize=#1\relax\linewidth=\hsize\textwidth=\hsize\parindent=0pt\parskip=0pt\vskip0pt\ifx\relax#2\relax\else{\ENset\fontsize{10.6}{13.4}\selectfont\raggedright\hyphenpenalty=10000\bfseries\color{Ink}\noindent\strut#2\strut\par}\vskip 1.5pt\nointerlineskip\fi{#3\noindent\begin{tabular}[t]{@{}#4@{}}#5\end{tabular}\par}\ifx\relax#6\relax\else\vskip 3pt{\ENset\fontsize{9.2}{12.2}\selectfont\itshape\color{Dim}\noindent#6\par}\fi}}
+\newcommand{\TabRow}[1]{\par\vskip 3pt\noindent\vbox{\hbox to\hsize{#1}\kern0pt}\par\vskip 12pt}
+% a paragraph with a table or a figure at its right: {letters}{anchors}{number}{words}{width}{what stands there}
+\newbox\SideBox\newbox\FigBox\newcount\SideN\newcount\SideK
+\newcommand{\PrWith}[6]{\par{#1\setbox\SideBox=\hbox{#6}\SideN=\numexpr\dimexpr\ht\SideBox+\dp\SideBox+.45\baselineskip\relax/\baselineskip\relax\ifnum\SideN>45 \errmessage{too high for the side of a paragraph}\SideN=1 \fi
+ \def\SideP{}\SideK=0 \loop\ifnum\SideK<\SideN\edef\SideP{\SideP10000 }\advance\SideK1 \repeat\interlinepenalties=\numexpr\SideN+1\relax\SideP0
+ \hangindent=-\dimexpr#5+7mm\relax\hangafter=-\SideN\emergencystretch=3em
+ \noindent\strut\Beam{#3}\rlap{\hskip\dimexpr\hsize-#5\relax\raise\ht\strutbox\vtop to0pt{\vskip0pt\box\SideBox\vss}}#2#4\strut\par
+ \ifnum\prevgraf<\SideN\nobreak\vskip\dimexpr\baselineskip*\numexpr\SideN-\prevgraf\relax\relax\penalty0\fi}\vskip\RowGap}
+% {letters}{anchors}{number}{words}{drawing}{caption}{height in mm}: beside the paragraph if it is narrow, otherwise above it
+\newcommand{\FigWith}[7]{\par\setbox\FigBox=\hbox{#5}\ifdim\wd\FigBox>84mm \Figure{#7}{\box\FigBox}{#6}\par{#1\noindent\strut\Beam{#3}#2#4\strut\par}\vskip\RowGap\else\ifdim\wd\FigBox<46mm\SideW=46mm\else\SideW=\wd\FigBox\fi
+ \PrWith{#1}{#2}{#3}{#4}{\SideW}{\vtop{\hsize=\SideW\vskip0pt\hbox to\hsize{\hss\box\FigBox\hss}\vskip 5pt{\ENset\fontsize{9.2}{12.2}\selectfont\color{Dim}\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent#6\par}\vskip 4pt}}\fi}
+\newdimen\SideW
+% two small figures side by side: {height in mm}{drawing}{caption}{width}{drawing}{caption}{width}
+\newcommand{\FigOne}[3]{\vtop{\hsize=#3\linewidth=\hsize\vskip0pt\hbox to\hsize{\hss#1\hss}\vskip 5pt{\ENset\fontsize{9.2}{12.2}\selectfont\color{Dim}\leftskip=0pt plus 1fil\rightskip=0pt plus 1fil\parfillskip=0pt\noindent#2\par}}}
+\newcommand{\FigPair}[7]{\par\vskip 4pt\needspace{#1mm}\noindent\hbox to\hsize{\hfil\FigOne{#2}{#3}{#4}\hfil\hfil\FigOne{#5}{#6}{#7}\hfil}\par\vskip 12pt}
+% an empty square for a character that is missing in the old copies
+\newcommand{\ZhBox}{\leavevmode\kern.06em\hbox{\vrule\vbox to .82em{\hrule width .82em\vfill\hrule}\vrule}\kern.06em}
+\def\UrlBreaks{\do\/\do\-\do\.\do\_}\def\UrlBigBreaks{\do\/}\def\UrlNoBreaks{\do\:\do\/}
+\makeatother
+\renewcommand{\GwA}{.17}\renewcommand{\GwB}{.17}\renewcommand{\GwC}{.21}\renewcommand{\GwD}{.41}
+\newcommand{\Leaf}[1]{\leavevmode\AtKey{pe#1}\Beside{\llap{\normalfont\sffamily\scriptsize\hyperlink{ps#1}{\color{Ochre}#1}\hskip 3mm\hskip\PrOut}\hfil}}
+\newcommand{\LeafS}[1]{\leavevmode\AtKey{ps#1}\Beside{\llap{\normalfont\fontsize{9}{10}\selectfont\hyperlink{pe#1}{\color{Ochre}\SN{#1}}\hskip 3mm\hskip\PrOut}\hfil}}
+\newcommand{\PgR}[1]{\hyperlink{#1}{\textcolor{Sea}{p.\,\PageFor{#1}}}}
+\newcommand{\RI}[1]{{\sffamily\fontsize{9.8}{12}\selectfont\color{Ochre}#1}}
+\newcommand{\Lab}[2]{\par\needspace{74pt}{\ENset\noindent\strut#1\RI{#2}\strut\par}\nobreak\vskip 3pt}
+\newcommand{\LabS}[2]{\par\needspace{74pt}{\SAset\noindent\strut#1{\color{Ochre}#2}\strut\par}\nobreak\vskip 3pt}
+\newcommand{\NumBreak}{\penalty200\relax}\patchcmd{\CRow}{\hbox to\textwidth}{\hbox to\linewidth}{}{\errmessage{CRow}}
+\newcommand{\Less}{\ensuremath{^{\circ}}}\newcommand{\Ring}{\ensuremath{\circ}}\newcommand{\GBar}{\hskip .45em plus .1em\relax{\color{Dim}\vrule width .5pt height 1.6ex depth .5ex}\hskip .45em plus .1em\relax}
+% numbers that stood above one another on his board
+\newcommand{\Stk}[1]{\leavevmode\kern 1.4pt{\fontsize{9.2}{11}\selectfont\ensuremath{\vcenter{\hbox{{\color{Faint}\vrule width .4pt}\hskip 2.2pt\begin{tabular}{@{}r@{}}#1\end{tabular}\hskip 2.2pt{\color{Faint}\vrule width .4pt}}}}}\kern 1.4pt}
+\newcommand{\VerseAr}[4]{\needspace{8\baselineskip}\InBar{{\VerseSa{13}{20.4}{#2}}\nobreak\vskip 1pt{\ENset\fontsize{9.8}{13.4}\selectfont\itshape\color{Dim}\raggedright\interlinepenalty=10000\noindent\strut#3\strut\par}\nobreak\vskip 5pt{\ENset\fontsize{12.6}{17.6}\selectfont\color{Ink}\interlinepenalty=10000\noindent\strut#1#4\strut\par}}}
+\newcommand{\VerseAs}[2]{\needspace{5\baselineskip}\InBar{\VerseSa{13}{20.4}{#1#2}}}
+\newcommand{\VerseQe}[2]{{\ENset\leftskip=8mm\rightskip=4mm plus 3.4em\interlinepenalty=300\noindent\strut#1#2\strut\par}\vskip\RowGap}
+\newcommand{\RunOn}{\vskip-\RowGap\relax}
+\newcommand{\VerseQs}[2]{{\SAset\leftskip=8mm\rightskip=0pt plus 3em\hyphenpenalty=3000\interlinepenalty=300\noindent\strut#1#2\strut\par}\vskip\RowGap}
+\newcommand{\Colo}[2]{\vskip 6pt{\ENset\itshape\noindent\strut#1#2\strut\par}\vskip 10pt}\newcommand{\ColoS}[2]{\vskip 6pt{\SAset\noindent\strut#1#2\strut\par}\vskip 10pt}
+\newcommand{\Remark}[1]{\par\vskip 4pt\needspace{90pt}{\ENset\fontsize{10.4}{14.4}\selectfont\itshape\color{Dim}\leftskip=8mm\rightskip=8mm\noindent\strut#1\strut\par}\nobreak\vskip 9pt}
+\newcommand{\OrPartOne}[3]{\par\vskip 26pt\Drop{#1}{1}{#2}\SAhead{\fontsize{21}{31}\selectfont\color{Ink}#3}\vskip 2pt\Rule\vskip 12pt}
+\newcommand{\OrPart}[3]{\par\clearpage\Drop{#1}{1}{#2}\SAhead{\fontsize{21}{31}\selectfont\color{Ink}#3}\vskip 2pt\Rule\vskip 12pt}
+\newcommand{\OrVerse}[3]{\par\vskip 14pt\needspace{178pt}\SAhead{\AtKey{#1}{\fontsize{10.6}{15}\selectfont\color{Ochre}#2}\\*\fontsize{14}{21}\selectfont\color{Ink}#3}\nobreak\vskip 6pt}
+\newcommand{\FN}[1]{{\normalfont\fontsize{9}{9}\selectfont #1}}

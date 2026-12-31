@@ -1,0 +1,81 @@
+verse	for	measure	grinder	quotient	revolutions and so on in a cycle, reduced	days in a cycle, reduced	check
+G32.426	the Sun	revolutions	94602	259	576	210389	the smallest number that works
+G32.426	the Sun	signs	113078	3715	6912	210389	the smallest number that works
+G32.427	the Sun	degrees	59873	59011	207360	210389	the smallest number that works
+G32.427	the Sun	minutes	81647	4828291	12441600	210389	the smallest number that works
+G32.428	the Sun	seconds	60971	216335491	746496000	210389	the smallest number that works
+G32.429	the Sun	thirds	144782	30822671491	44789760000	210389	the smallest number that works
+G32.430	the Sun	fourths	9426	120402191491	2687385600000	210389	the smallest number that works
+G32.432	the Moon	revolutions	776837	28433	78898	2155625	the smallest number that works
+G32.433	the Moon	signs	2040726	896311	946776	2155625	the smallest number that works
+G32.434	the Moon	degrees	340121	4481555	5680656	431125	the smallest number that works
+G32.435	the Moon	minutes	21158	16727119	68167872	86225	the smallest number that works
+G32.436	the Moon	seconds	16134	765314315	818014464	17245	the smallest number that works
+G32.437	the Moon	thirds	6518	18550831927	9816173568	3449	works; the smallest is 3,069
+G32.438	the Moon	fourths	2293	391565427511	588970414080	3449	the smallest number that works
+G32.440	the Moon’s apogee	revolutions	718667879	222361	488219	1577917500	the smallest number that works
+G32.441	the Moon’s apogee	signs	61202254	227237	488219	131493125	the smallest number that works
+G32.442	the Moon’s apogee	degrees	18966584	2112623	2929314	26298625	the smallest number that works
+G32.443	the Moon’s apogee	minutes	5087032	33997627	35151768	5259725	the smallest number that works
+G32.444	the Moon’s apogee	seconds	73271	29381063	421821216	1051945	the smallest number that works
+G32.445	the Moon’s apogee	thirds	93768	2256011395	5061854592	210389	the smallest number that works
+G32.446	the Moon’s apogee	fourths	169874	245225031811	303711275520	210389	the smallest number that works
+G32.448	the node	revolutions	625606177	92072	116113	788958750	the smallest number that works
+G32.449	the node	signs	115563401	204093	232226	131493125	the smallest number that works
+G32.450	the node	degrees	23643671	1252691	1393356	26298625	the smallest number that works
+G32.451	the node	minutes	4161858	13230235	16720272	5259725	the smallest number that works
+G32.452	the node	seconds	872794	166472807	200643264	1051945	the smallest number that works
+G32.453	the node	thirds	37668	431077507	2407719168	210389	the smallest number that works
+G32.454	the node	fourths	168939	116001597571	144463150080	210389	the smallest number that works
+G32.456	Mars	revolutions	16101213	23437	191402	131493125	the smallest number that works
+G32.457	Mars	signs	34215049	597643	2296824	131493125	the smallest number that works
+G32.458	Mars	degrees	1319404	691391	13780944	26298625	the smallest number that works
+G32.459	Mars	minutes	1863192	58580731	165371328	5259725	the smallest number that works
+G32.460	Mars	seconds	155266	292903655	1984455936	1051945	the smallest number that works
+G32.461	Mars	thirds	188263	21309077635	23813471232	210389	the smallest number that works
+G32.462	Mars	fourths	48722	330884203651	1428808273920	210389	the smallest number that works
+G32.464	Mercury’s fast apogee	revolutions	23587276	268129	896851	78895875	the smallest number that works
+G32.465	Mercury’s fast apogee	signs	5896819	804387	3587404	26298625	the smallest number that works
+G32.466	Mercury’s fast apogee	degrees	1859424	7609339	21524424	5259725	the smallest number that works
+G32.467	Mercury’s fast apogee	minutes	154952	38046695	258293088	1051945	the smallest number that works
+G32.468	Mercury’s fast apogee	seconds	153172	2256578179	3099517056	210389	the smallest number that works
+G32.469	Mercury’s fast apogee	thirds	184890	163431465091	185971023360	210389	the smallest number that works
+G32.470	Mercury’s fast apogee	fourths	108276	5742562165891	11158261401600	210389	the smallest number that works
+G32.472	Jupiter	revolutions	76053038	17555	30352	131493125	the smallest number that works
+G32.473	Jupiter	signs	28253274	78259	364224	131493125	the smallest number that works
+G32.474	Jupiter	degrees	4708879	391295	2185344	26298625	the smallest number that works
+G32.475	Jupiter	minutes	830717	4141819	26224128	5259725	the smallest number that works
+G32.476	Jupiter	seconds	682861	204277991	314689536	1051945	the smallest number that works
+G32.477	Jupiter	thirds	179632	3224216707	3776274432	210389	the smallest number that works
+G32.478	Jupiter	fourths	185331	199590487171	226576465920	210389	the smallest number that works
+G32.480	Venus’s fast apogee	revolutions	70046049	311734	585199	131493125	the smallest number that works
+G32.481	Venus’s fast apogee	signs	38710452	2067331	7022388	131493125	the smallest number that works
+G32.482	Venus’s fast apogee	degrees	6451742	10336655	42134328	26298625	the smallest number that works
+G32.483	Venus’s fast apogee	minutes	1414266	135951931	505611936	5259725	the smallest number that works
+G32.484	Venus’s fast apogee	seconds	643828	3713431271	6067343232	1051945	the smallest number that works
+G32.485	Venus’s fast apogee	thirds	123782	42836529283	72808118784	210389	the smallest number that works
+G32.486	Venus’s fast apogee	fourths	9076	188452766851	4368487127040	210389	the smallest number that works
+G32.488	Saturn	revolutions	113065211	10502	36641	394479375	the smallest number that works
+G32.489	Saturn	signs	61139584	68147	146564	131493125	the smallest number that works
+G32.490	Saturn	degrees	18956139	633863	879384	26298625	the smallest number that works
+G32.491	Saturn	minutes	264747	531163	10552608	5259725	the smallest number that works
+G32.492	Saturn	seconds	811021	97629287	126631296	1051945	the smallest number that works
+G32.493	Saturn	thirds	190312	1374565507	1519575552	210389	the smallest number that works
+G32.494	Saturn	fourths	185509	80392494211	91174533120	210389	the smallest number that works
+G32.496	the Moon’s anomaly	revolutions	341213953	12383193	57265117	1577917500	the smallest number that works
+G32.497	the Moon’s anomaly	signs	78227703	34068082	57265117	131493125	the smallest number that works
+G32.498	the Moon’s anomaly	degrees	26187263	342135761	343590702	26298625	the smallest number that works
+G32.499	the Moon’s anomaly	minutes	4373824	3428632315	4123088424	5259725	the smallest number that works
+G32.500	the Moon’s anomaly	seconds	13837	650807879	49477061088	1051945	the smallest number that works
+G32.501	the Moon’s anomaly	thirds	123880	349593467011	593724733056	210389	the smallest number that works
+G32.502	the Moon’s anomaly	fourths	142324	24098582789251	35623483983360	210389	the smallest number that works
+G32.504	intercalary months in solar months	months	672509	20670	66389	2160000	the smallest number that works
+G32.505	omitted lunar days in lunar days	days	6247031	97749	418043	26716668	the smallest number that works
+G32.506	Sine of the greatest declination, 1,397, and Radius	minutes	347	141	1397	3438	the smallest number that works
+G32.507	intercalary months in civil days	revolutions	18900317	19085	132778	131493125	the smallest number that works
+G32.508	intercalary months in civil days	signs	122110391	1479643	1593336	131493125	the smallest number that works
+G32.509	intercalary months in civil days	degrees	24734836	8991551	9560016	26298625	the smallest number that works
+G32.510	intercalary months in civil days	minutes	3814478	83197819	114720192	5259725	the smallest number that works
+G32.511	intercalary months in civil days	seconds	142549	186548711	1376642304	1051945	the smallest number that works
+G32.512	intercalary months in civil days	thirds	134606	10569239683	16519707648	210389	the smallest number that works
+G32.513	intercalary months in civil days	fourths	93412	440081638531	991182458880	210389	the smallest number that works
