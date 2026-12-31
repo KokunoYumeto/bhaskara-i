@@ -1,6 +1,6 @@
 # आर्यभटीयभाष्यम् · Bhāskara I, commentary on the *Āryabhaṭīya* (629)
 
-> **How the English was checked.** GPT-6.2 Sol translated the whole from the Sanskrit on 29 December 2026. Twelve readers (Claude Opus 5.6, effort high) read it sentence by sentence beside the Sanskrit and calculated every example again; 108 mistakes had been hidden in their copies to measure the reading, and they found 106. Then it was compared with a machine translation in the library Pramāṇa and with what is open of Agathe Keller's work. All in all 683 places were changed. It has not yet been fully reviewed by a person who reads Sanskrit. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/bhaskara-i/issues).
+> **How the English was checked.** GPT-6.2 Sol translated the whole from the Sanskrit on 29 December 2026. Twelve readers (Claude Opus 5.6, effort high) read it sentence by sentence beside the Sanskrit and calculated every example again; 108 mistakes had been hidden in their copies to measure the reading, and they found 106. Then it was compared with a machine translation in the library Pramāṇa and with what is open of Agathe Keller's work. All in all 684 places were changed. It has not yet been fully reviewed by a person who reads Sanskrit. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/bhaskara-i/issues).
 
 [PDF, Sanskrit and English](bhaskara-i-aryabhatiyabhashya-sa-en.pdf), 492 pages
 
