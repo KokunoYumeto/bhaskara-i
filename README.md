@@ -44,7 +44,7 @@ No other English translation of the whole commentary is known to us (searched on
 
 | File | |
 |---|---|
-| [commentary.tsv](commentary.tsv) | the whole book in its order: sentence numbers, passage, verses, kind (verse of Āryabhaṭa, other verse, prose, heading, colophon, drawing), page of the print, Sanskrit, English. `{6\|1\|4}` is a stack of numbers as on his board, 6 1/4; a small ring `°` behind a number takes it away; ` / ` divides the lines of a verse |
+| [commentary.tsv](commentary.tsv) | the whole book in its order: sentence numbers, passage, verses, kind (verse of Āryabhaṭa, other verse, prose, heading, colophon, drawing), page of the print, Sanskrit, English. `{6\|1\|4}` is a stack of numbers as on his board, 6 1/4; a small ring `°` behind a number takes it away; ` / ` divides the lines of a verse. The other files name places by these sentence numbers: G19.15 is sentence 15 of passage G19 |
 | [passages.tsv](passages.tsv) | the 119 passages with their titles and pages |
 | [verses-of-aryabhata.tsv](verses-of-aryabhata.tsv) | Āryabhaṭa's verses alone, in Sanskrit, in Latin letters, and in English |
 | [notes.tsv](notes.tsv) | 461 notes, each with the words on which it hangs |
