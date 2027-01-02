@@ -1,8 +1,8 @@
 # आर्यभटीयभाष्यम् · Bhāskara I, commentary on the *Āryabhaṭīya* (629)
 
-> **How the English was checked.** GPT-6.2 Sol translated the whole from the Sanskrit on 29 December 2026. Twelve readers (Claude Opus 5.6, effort high) read it sentence by sentence beside the Sanskrit and calculated every example again; 108 mistakes had been hidden in their copies to measure the reading, and they found 106. Then it was compared with a machine translation in the library Pramāṇa and with what is open of Agathe Keller's work. All in all 684 places were changed. It has not yet been fully reviewed by a person who reads Sanskrit. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/bhaskara-i/issues).
+> **How the English was checked.** GPT-6.2 Sol translated the whole from the Sanskrit on 29 December 2026. Twelve readers (Claude Opus 5.6, effort high) read it sentence by sentence beside the Sanskrit and calculated every example again; 108 mistakes had been hidden in their copies to measure the reading, and they found 106. Then it was compared with a machine translation in the library Pramāṇa and with what is open of Agathe Keller's work. These readings changed 684 places. Corrections are welcome in the [issues](https://github.com/KokunoYumeto/bhaskara-i/issues).
 
-[PDF, Sanskrit and English](bhaskara-i-aryabhatiyabhashya-sa-en.pdf), 493 pages
+[PDF, Sanskrit and English](bhaskara-i-aryabhatiyabhashya-sa-en.pdf), 495 pages
 
 **For the phone:** [read](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Bhaskara_I_Commentary_on_the_Aryabhatiya_Sanskrit_and_English.epub) (EPUB, 1.2 MB) · [to be read aloud](https://kokunoyumeto.github.io/mathematical-classics-epub/books/Bhaskara_I_Commentary_on_the_Aryabhatiya_English_to_listen_to.epub) · [all books for the phone](https://kokunoyumeto.github.io/mathematical-classics-epub/)
 
@@ -10,7 +10,7 @@ In the year 499 Āryabhaṭa put the mathematics and the astronomy of his time i
 
 All the manuscripts break off in the sixth verse of the last chapter. From there on the text is that of Someśvara, who took what is best from Bhāskara's commentary and made a shorter one.
 
-The English stands first, whole and without footnotes, with Āryabhaṭa's verses in Sanskrit, in Latin letters, and in English. After it come 461 notes, the glossary, the whole Sanskrit text, and the readings. The page numbers of the print, in the margin, lead from one language to the other.
+The English stands first, whole and without footnotes, with Āryabhaṭa's verses in Sanskrit, in Latin letters, and in English. After it come 471 notes, the glossary, the whole Sanskrit text, and the readings. The page numbers of the print, in the margin, lead from one language to the other.
 
 Some places to begin with, by the passages of `commentary.tsv`:
 
@@ -50,9 +50,10 @@ No other English translation of the whole commentary is known to us (searched on
 | [passages.tsv](passages.tsv) | the 119 passages with their titles and pages |
 | [verses-of-aryabhata.tsv](verses-of-aryabhata.tsv) | Āryabhaṭa's verses alone, in Sanskrit, in Latin letters, and in English |
 | [verses-in-two-commentaries.tsv](verses-in-two-commentaries.tsv) | the 108 verses of the last three chapters as they stand here (from 4.7 on after Someśvara) and in [Nīlakaṇṭha's commentary](https://github.com/KokunoYumeto/nilakantha), eight hundred years later, with the words that differ and the English of both books. 31 of them have other words |
-| [notes.tsv](notes.tsv) | 461 notes, each with the words on which it hangs |
+| [notes.tsv](notes.tsv) | 471 notes, each with the words on which it hangs |
 | [glossary.tsv](glossary.tsv) | 133 words |
-| [readings.tsv](readings.tsv) | 37 places where we follow something else than the print of 1976, with the reason |
+| [readings.tsv](readings.tsv) | 40 places where we follow something else than the print of 1976, with the reason |
+| [additions-of-the-editor.tsv](additions-of-the-editor.tsv) | the 47 additions of the editor of 1976 that are left out or replaced, with the reason |
 | [small-misprints.tsv](small-misprints.tsv) | 13 small misprints put right |
 | [figures/figures.py](figures/figures.py) | the 58 drawings, calculated from the numbers in the text |
 | [calculation/](calculation/) | the 80 pairs of grinders and quotients in the 91 verses at the end of the chapter on mathematics, checked by program |
@@ -69,7 +70,7 @@ To translate the book into another language, start from `commentary.tsv` and `no
 
 ## Where the Sanskrit comes from
 
-*Āryabhaṭīya of Āryabhaṭa, with the Commentary of Bhāskara I and Someśvara*, critically edited by Kripa Shankar Shukla, New Delhi, Indian National Science Academy, 1976. The edition rests on five manuscripts for Bhāskara, four in Trivandrum and one in London, and on one in Bombay for Someśvara. We typed it anew. In the footnotes of the edition there are about 370 places where all manuscripts agree against the print. Nearly always the editor was right to change them. At four places the manuscripts are right, and our text follows them ([readings.tsv](readings.tsv)). A digital text with separated words by Danielle Feller (2001, [Göttingen Register of Electronic Texts in Indian Languages](https://gretil.sub.uni-goettingen.de/)) was used only to find typing mistakes. The introduction, the headings, the footnotes, and the drawings of the editor are not reproduced.
+*Āryabhaṭīya of Āryabhaṭa, with the Commentary of Bhāskara I and Someśvara*, critically edited by Kripa Shankar Shukla, New Delhi, Indian National Science Academy, 1976. The edition rests on five manuscripts for Bhāskara, four in Trivandrum and one in London, and on one in Bombay for Someśvara. We typed it anew. In the footnotes of the edition there are about 370 places where all manuscripts agree against the print. Nearly always the editor was right to change them. At six places the manuscripts are right, and our text follows them ([readings.tsv](readings.tsv)). He completed the text in square brackets at more than 900 places. 47 of these additions, 234 words, are explanations of his own or sentences that say more than the text demands; they are left out or replaced, and [additions-of-the-editor.tsv](additions-of-the-editor.tsv) lists them with the reason. A long gap in the explanation of the eclipses (under verse 42 of the last chapter) is filled with eight sentences of another old commentator, Sūryadeva Yajvan, from K. V. Sarma's edition of 1976. A digital text with separated words by Danielle Feller (2001, [Göttingen Register of Electronic Texts in Indian Languages](https://gretil.sub.uni-goettingen.de/)) was used only to find typing mistakes. The introduction, the headings, the footnotes, and the drawings of the editor are not reproduced.
 
 ## Rights
 
