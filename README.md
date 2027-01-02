@@ -72,6 +72,12 @@ To translate the book into another language, start from `commentary.tsv` and `no
 
 *Āryabhaṭīya of Āryabhaṭa, with the Commentary of Bhāskara I and Someśvara*, critically edited by Kripa Shankar Shukla, New Delhi, Indian National Science Academy, 1976. The edition rests on five manuscripts for Bhāskara, four in Trivandrum and one in London, and on one in Bombay for Someśvara. We typed it anew. In the footnotes of the edition there are about 370 places where all manuscripts agree against the print. Nearly always the editor was right to change them. At six places the manuscripts are right, and our text follows them ([readings.tsv](readings.tsv)). He completed the text in square brackets at more than 900 places. 47 of these additions, 234 words, are explanations of his own or sentences that say more than the text demands; they are left out or replaced, and [additions-of-the-editor.tsv](additions-of-the-editor.tsv) lists them with the reason. A long gap in the explanation of the eclipses (under verse 42 of the last chapter) is filled with eight sentences of another old commentator, Sūryadeva Yajvan, from K. V. Sarma's edition of 1976. A digital text with separated words by Danielle Feller (2001, [Göttingen Register of Electronic Texts in Indian Languages](https://gretil.sub.uni-goettingen.de/)) was used only to find typing mistakes. The introduction, the headings, the footnotes, and the drawings of the editor are not reproduced.
 
+## Glossary
+
+The technical words of this translation are collected in a glossary, which anyone may use for other translations: [glossary.tsv](glossary.tsv).
+
+All our glossaries together: [look up a word](https://kokunoyumeto.github.io/mathematical-glossaries/) · [all lists with Sanskrit words](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/languages/sanskrit.md) · [the whole collection](https://github.com/KokunoYumeto/mathematical-glossaries).
+
 ## Rights
 
 The old text is in the public domain ([why](RIGHTS_OF_THE_COMMENTARY.md)). Where we hold rights, in the AI-produced translation, notes, glossary, drawings, programs, and typesetting, they are dedicated to the public domain under [CC0 1.0](LICENSE). The outlines of the Devanagari letters in `reader/sa-glyphs.tex` come from the font Shobhika and stay under the SIL Open Font License 1.1 (its text stands in that file).
